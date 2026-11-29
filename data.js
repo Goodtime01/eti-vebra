@@ -1,7 +1,7 @@
 // 1. SECRET ACCESS CODE FOR RATE CARD (Share this with clients who request it)
 const RATE_ACCESS_CODE = "ETI2026";
 
-// 2. SERVICE PRICING (NGN & USD) — Adjust numbers anytime
+// 2. SERVICE PRICING (NGN & USD) — Edit your numbers anytime
 const RATE_CARD = [
   { name: "CV Tailoring & ATS Optimization", NGN: "₦25,000+", USD: "$25+" },
   { name: "Words / Chats to Formatted PDF", NGN: "₦15,000+", USD: "$15+" },
