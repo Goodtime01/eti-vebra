@@ -112,4 +112,4 @@ document.getElementById("sendMailBtn").addEventListener("click", () => {
   const text = getContactText();
   const service = document.getElementById("cService").value;
   if (text) window.location.href = `mailto:obopetini999@outlook.com?subject=${encodeURIComponent("Eti-Vebra Inquiry: " + service)}&body=${encodeURIComponent(text)}`;
-});
+}); 
