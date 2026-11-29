@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eti-Vebra | Written by Eti — Etini Akan Obop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#home" class="brand">ETI-VEBRA <span>Written by Eti</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact" class="btn-gold-sm">Hire Eti</a>
+    </nav>
+  </header>
+
+  <!-- 1. HOME -->
+  <section id="home" class="hero">
+    <p class="eyebrow">AN E.A.O PRODUCTION • ETINI OBOP</p>
+    <h1>Words That Command.<br />Stories That <em>Outlive</em> the Moment.</h1>
+    <p class="lead">
+      All-Round Professional Writer — Copywriter, Ghostwriter, Scriptwriter, Poet & Storyteller.
+      I also tailor executive CVs and turn raw words or chat notes into polished PDF documents.
+    </p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn-gold">Explore Featured Work</a>
+      <a href="#services" class="btn-outline">Services & Rates</a>
+    </div>
+  </section>
+
+  <!-- QUOTE BANNER -->
+  <section class="quote-bar">
+    <blockquote>
+      “I believe in the power of stories — whether told through code, camera lenses,
+      or classroom lectures — to inspire change and build bridges across disciplines.”
+    </blockquote>
+    <cite>— Etini Akan Obop</cite>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" class="section">
+    <div class="section-head">
+      <span class="tag">ABOUT THE WRITER</span>
+      <h2>Bridging Science, Tech & Human Story</h2>
+    </div>
+    <div class="about-grid">
+      <div class="card">
+        <h3>Who is Eti?</h3>
+        <p>
+          I am <strong>Etini Akan Obop</strong>, founder of <strong>Eti-Vebra</strong>. Combining analytical rigor
+          with literary craft, I help brands, authors, executives, and creators turn scattered ideas into
+          high-impact narratives.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Five Creative Hats</h3>
+        <ul class="gold-list">
+          <li><strong>Copywriter:</strong> Persuasive brand & web copy that converts.</li>
+          <li><strong>Ghostwriter:</strong> Books, memoirs, and thought leadership in your voice.</li>
+          <li><strong>Scriptwriter:</strong> Documentary, film, and campaign storytelling.</li>
+          <li><strong>Poet & Storyteller:</strong> Cultural fiction rich in atmosphere and heritage.</li>
+          <li><strong>Document Architect:</strong> ATS-ready CVs & clean Words-to-PDF formatting.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES + CODE-GATED PRICING -->
+  <section id="services" class="section alt-bg">
+    <div class="section-head">
+      <span class="tag">SERVICES</span>
+      <h2>What I Craft For You</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card"><h3>Brand Stories</h3><p>Founder narratives, brand voice guides, and persuasive website copy.</p></div>
+      <div class="card"><h3>Books & Ghostwriting</h3><p>Full fiction manuscripts, memoirs, and e-books written seamlessly.</p></div>
+      <div class="card"><h3>Blog Posts</h3><p>Engaging articles, essays, and SEO-friendly editorial content.</p></div>
+      <div class="card"><h3>CV Tailoring</h3><p>ATS-optimized resumes rewritten to highlight impact, metrics, and clarity.</p></div>
+      <div class="card"><h3>Words / Chats to PDF</h3><p>Turn messy notes, voice transcripts, or WhatsApp chats into sleek PDF documents.</p></div>
+      <div class="card"><h3>Speeches & Scripts</h3><p>Keynotes, tributes, and documentary or short-film scripts.</p></div>
+    </div>
+
+    <!-- VIP Rate Card Gate -->
+    <div class="gate-box" id="pricingGate">
+      <h3>Unlock Service Rates (NGN / USD)</h3>
+      <p>Request an access code from Eti via WhatsApp or Email, then enter it below to view starting rates.</p>
+      <div class="gate-actions">
+        <a class="btn-outline" target="_blank" href="https://wa.me/2349117659325?text=Hello%20Eti%2C%20I%20would%20like%20to%20request%20an%20access%20code%20to%20view%20your%20Eti-Vebra%20rate%20card.">Request Code (WhatsApp)</a>
+        <a class="btn-outline" href="mailto:obopetini999@outlook.com?subject=Request%20for%20Eti-Vebra%20Rate%20Card%20Code">Request Code (Email)</a>
+      </div>
+      <div class="code-row">
+        <input type="text" id="accessCodeInput" placeholder="Enter access code..." />
+        <button id="unlockPriceBtn" class="btn-gold">Unlock Prices</button>
+      </div>
+      <p id="codeError" class="error-msg"></p>
+    </div>
+
+    <!-- Hidden Rate Card (Opens when unlocked) -->
+    <div class="rate-card hidden" id="rateCard">
+      <div class="rate-header">
+        <div>
+          <span class="tag">UNLOCKED RATE CARD</span>
+          <h3>Starting Investment</h3>
+        </div>
+        <div class="curr-switch">
+          <button class="curr-btn active" data-curr="NGN">NGN (₦)</button>
+          <button class="curr-btn" data-curr="USD">USD ($)</button>
+        </div>
+      </div>
+      <div id="priceList" class="price-grid"></div>
+      <p class="rate-note">* Custom packages available for multi-chapter books and corporate retainers.</p>
+    </div>
+  </section>
+
+  <!-- 4. PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="section-head">
+      <span class="tag">PORTFOLIO</span>
+      <h2>Featured Works & Transformations</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fiction">Fiction</button>
+        <button class="filter-btn" data-filter="cv">CV & PDF</button>
+        <button class="filter-btn" data-filter="copy">Speeches & Brand</button>
+      </div>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Featured Story -->
+      <article class="card featured port-item" data-cat="fiction">
+        <span class="badge">FEATURED NOVEL EXCERPT</span>
+        <h3>The Last Son of Aiyetoro</h3>
+        <p class="sub">Book One: The Weight of Inheritance • An E.A.O Production</p>
+        <p>
+          In the West African river town of Aiyetoro, nine-year-old Ademola inherits his late father’s
+          wealth—and a deadly covenant with a serpent spirit. Read Chapters 1 & 2 before the debt comes due.
+        </p>
+        <button id="openStoryBtn" class="btn-gold">Read Chapters 1 & 2 (Cliffhanger)</button>
+      </article>
+
+      <!-- CV & PDF Transformation -->
+      <article class="card port-item" data-cat="cv">
+        <span class="badge">CV TAILORING & PDF DESIGN</span>
+        <h3>Raw Draft → Executive ATS PDF</h3>
+        <p>See how unformatted text or messy career notes are transformed into clean, recruiter-ready PDFs.</p>
+        <div class="cv-tabs">
+          <button class="cv-btn active" data-view="before">Before (Raw Text)</button>
+          <button class="cv-btn" data-view="after">After (Tailored PDF)</button>
+        </div>
+        <div id="cvPreview" class="cv-preview"></div>
+      </article>
+
+      <!-- Brand & Speeches -->
+      <article class="card port-item" data-cat="copy">
+        <span class="badge">BRAND STORY & SPEECHES</span>
+        <h3>Cross-Disciplinary Narrative</h3>
+        <p>
+          From cultural tourism campaigns reaching 2,000+ community members to keynote speeches and
+          founder brand stories that turn vision into authority.
+        </p>
+        <a href="#contact" class="text-link">Commission a Speech or Brand Story →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. BLOG -->
+  <section id="blog" class="section alt-bg">
+    <div class="section-head">
+      <span class="tag">JOURNAL</span>
+      <h2>Notes on Craft & Storytelling</h2>
+    </div>
+    <div id="blogGrid" class="grid-3"></div>
+  </section>
+
+  <!-- 6. CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-head">
+      <span class="tag">CONTACT</span>
+      <h2>Let’s Write Something Unforgettable</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="card">
+        <h3>Direct Channels</h3>
+        <p>Reach out directly for projects, CV tailoring, PDF conversions, or full manuscript inquiries.</p>
+        <ul class="contact-list">
+          <li><strong>WhatsApp / Call:</strong> <a target="_blank" href="https://wa.me/2349117659325">09117659325</a></li>
+          <li><strong>Email:</strong> <a href="mailto:obopetini999@outlook.com">obopetini999@outlook.com</a></li>
+          <li><strong>Instagram:</strong> <a target="_blank" href="https://instagram.com/goodtime_obop">@goodtime_obop</a></li>
+        </ul>
+      </div>
+      <form id="contactForm" class="card form-box">
+        <input type="text" id="cName" placeholder="Your Name" required />
+        <select id="cService">
+          <option value="Brand Story">Brand Story / Copywriting</option>
+          <option value="Book / Ghostwriting">Book / Ghostwriting</option>
+          <option value="CV Tailoring">CV Tailoring</option>
+          <option value="Words to PDF">Convert Words / Chats to PDF</option>
+          <option value="Blog Post / Speech">Blog Post / Speech / Script</option>
+        </select>
+        <textarea id="cMsg" rows="4" placeholder="Tell Eti about your project..." required></textarea>
+        <div class="form-btns">
+          <button type="button" id="sendWaBtn" class="btn-gold">Send via WhatsApp</button>
+          <button type="button" id="sendMailBtn" class="btn-outline">Send via Email</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Eti-Vebra — Written by Eti (Etini Akan Obop). All rights reserved.</p>
+  </footer>
+
+  <!-- STORY READER MODAL (CHAPTERS 1 & 2) -->
+  <div class="modal hidden" id="storyModal">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div>
+          <span class="tag">FEATURED EXCERPT</span>
+          <h3>The Last Son of Aiyetoro</h3>
+        </div>
+        <button id="closeStoryBtn" class="close-btn">✕</button>
+      </div>
+      <div class="chap-tabs">
+        <button class="chap-btn active" data-chap="0">Chapter 1</button>
+        <button class="chap-btn" data-chap="1">Chapter 2</button>
+      </div>
+      <h4 id="storyTitle" class="story-title"></h4>
+      <div id="storyBody" class="story-body"></div>
+      <div class="cliffhanger-cta">
+        <p><strong>Cliffhanger!</strong> Want to read further or commission a story like this?</p>
+        <a target="_blank" class="btn-gold-sm" href="https://wa.me/2349117659325?text=Hello%20Eti%2C%20I%20just%20read%20Chapters%201%20%26%202%20of%20The%20Last%20Son%20of%20Aiyetoro!">Message Eti on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
