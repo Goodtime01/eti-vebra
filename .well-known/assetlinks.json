@@ -1,8 +1,12 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.goodtime01.twa",
-        "sha256_cert_fingerprints": ["A6:8D:4C:F3:62:AA:1A:DF:D9:4F:0F:94:D8:11:29:FC:A4:D0:0E:7E:FF:EF:BD:3E:A9:44:6E:2E:C1:9A:02:21"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.eti_vebra.twa",
+      "sha256_cert_fingerprints": [
+        "7C:65:91:93:C6:16:DE:C4:07:49:FF:54:74:FA:0C:CE:41:48:DA:E3:1C:3B:6E:EC:08:33:AA:A5:FF:B6:6D:CF"
+      ]
+    }
+  }
+]
